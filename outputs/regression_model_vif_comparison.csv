@@ -1,0 +1,11 @@
+Model,Variable,VIF
+Full_Model,Wind_Speed,1.567330983370302
+Full_Model,Temperature,12.330093483205019
+Full_Model,Dew_Point,6.329485049903661
+Full_Model,Pressure,6.070078277060158
+Without_Temperature,Wind_Speed,1.4914210332611557
+Without_Temperature,Dew_Point,1.1304714072663093
+Without_Temperature,Pressure,1.4368597632642517
+Without_Dew_Point,Wind_Speed,1.3941069276271378
+Without_Dew_Point,Temperature,2.202204132213898
+Without_Dew_Point,Pressure,2.769515744401782

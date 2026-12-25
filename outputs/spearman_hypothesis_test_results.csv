@@ -1,0 +1,5 @@
+Variable,Spearman_Rho,Raw_P_Value,Holm_Adjusted_P_Value,Decision,Conclusion
+Wind_Speed,-0.42469103387512264,2.3424907971504663e-76,9.369963188601865e-76,Reject H0,Significant association
+Temperature,0.012353665744862997,0.6084500118899105,0.6084500118899105,Fail to reject H0,Not significant
+Dew_Point,0.25468076168752246,6.722704842076004e-27,2.0168114526228013e-26,Reject H0,Significant association
+Pressure,-0.1140225398436872,2.0991804939660593e-06,4.198360987932119e-06,Reject H0,Significant association
